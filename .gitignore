@@ -66,3 +66,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# Generated feature files (large CSV files)
+*_features*.csv
