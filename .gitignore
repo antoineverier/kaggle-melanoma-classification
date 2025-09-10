@@ -69,3 +69,5 @@ Thumbs.db
 
 # Generated feature files (large CSV files)
 *_features*.csv
+metadataTest.csv
+metadataTrain.csv
