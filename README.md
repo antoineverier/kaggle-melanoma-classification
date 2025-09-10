@@ -1,8 +1,10 @@
 # Melanoma classification project
 
-A comprehensive machine learning project for automated melanoma classification using dermatoscopic images. This project implements various computer vision and machine learning techniques including image segmentation, feature extraction, and classification models.
+A comprehensive machine learning project for automated melanoma classification using dermatoscopic images. This project implements various computer vision and machine learning techniques including image segmentation, feature extraction, and classification models. 
 
-## 📋 Table of Contents
+The features extracted are not in the repository due to their large size.
+
+## 📋 Table of contents
 
 - [Project overview](#project-overview)
 - [Dataset](#dataset)
@@ -11,7 +13,7 @@ A comprehensive machine learning project for automated melanoma classification u
 - [Usage](#usage)
 - [Methodology](#methodology)
 
-## 🎯 Project Overview
+## 🎯 Project overview
 
 This project focuses on the automated classification of skin lesions for melanoma detection using dermatoscopic images. The pipeline includes:
 
@@ -24,17 +26,17 @@ This project focuses on the automated classification of skin lesions for melanom
 
 The dataset consists of dermatoscopic images with the following structure:
 
-- **Training Set**: 19,000 images with metadata
-- **Test Set**: Images for evaluation
+- **Training set**: 19,000 images with metadata
+- **Test set**: Images for evaluation
 - **Classes**: Multi-class skin lesion classification
 - **Metadata**: Patient information including age, sex, and lesion position
 
-### Metadata Format
+### Metadata format
 ```
 ID, CLASS, SEX, AGE, POSITION
 ```
 
-## 📁 Repository Structure
+## 📁 Repository structure
 
 ```
 kaggle_melanoma_classification/
@@ -90,7 +92,7 @@ kaggle_melanoma_classification/
 ### Setup
 1. Clone this repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/antoineverier/kaggle-melanoma-classification.git
 cd kaggle_melanoma_classification
 ```
 
@@ -101,12 +103,12 @@ pip install -r requirements.txt  # Create this file with above dependencies
 
 ## 🔬 Methodology
 
-### 1. **Data Preprocessing**
+### 1. **Data preprocessing**
    - Image resizing to standard dimensions
    - Segmentation mask generation
    - Data quality assessment and cleaning
 
-### 2. **Feature Engineering**
+### 2. **Feature engineering**
    - Implementation of dermatological ABCDE criteria
    - Advanced texture analysis using GLCM
    - Multi-color space feature extraction
