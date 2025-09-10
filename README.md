@@ -4,7 +4,7 @@ A comprehensive machine learning project for automated melanoma classification u
 
 The features extracted are not in the repository due to their large size.
 
-## 📋 Table of contents
+## Table of contents
 
 - [Project overview](#project-overview)
 - [Dataset](#dataset)
@@ -13,7 +13,7 @@ The features extracted are not in the repository due to their large size.
 - [Usage](#usage)
 - [Methodology](#methodology)
 
-## 🎯 Project overview
+## Project overview
 
 This project focuses on the automated classification of skin lesions for melanoma detection using dermatoscopic images. The pipeline includes:
 
@@ -22,7 +22,7 @@ This project focuses on the automated classification of skin lesions for melanom
 - **Machine Learning**: Multiple classification algorithms including Random Forest, SVM, and KNN.
 - **Deep Learning**: U-Net architecture for semantic segmentation.
 
-## 📊 Dataset
+## Dataset
 
 The dataset consists of dermatoscopic images with the following structure:
 
@@ -36,7 +36,7 @@ The dataset consists of dermatoscopic images with the following structure:
 ID, CLASS, SEX, AGE, POSITION
 ```
 
-## 📁 Repository structure
+## Repository structure
 
 ```
 kaggle_melanoma_classification/
@@ -44,7 +44,6 @@ kaggle_melanoma_classification/
 ├── IMA205_Report.pdf                  # Detailed project report
 ├── SampleSubmission.csv               # Kaggle submission format
 │
-├── 📊 Data Files
 ├── metadataTrain.csv                  # Training metadata
 ├── metadataTest.csv                   # Test metadata
 ├── metadataTrain_features1.csv        # Extracted features (method 1)
@@ -52,7 +51,6 @@ kaggle_melanoma_classification/
 ├── metadataTrain_features2.csv        # Extracted features (method 2)
 ├── metadataTest_features2.csv         # Test features (method 2)
 │
-├──
 ├── Train/                             # Training images
 │   ├── Train/                         # Original training images
 │   ├── Train_resize/                  # Resized training images
@@ -69,21 +67,19 @@ kaggle_melanoma_classification/
 │   ├── Test_wseg/                     # Test images with segmentation
 │   └── Segmentation/                  # Test segmentation masks
 │
-└──
-    └── src/
-        ├── __init__.py
-        ├──
-        ├── eda.ipynb                   # Exploratory Data Analysis
-        ├── extract_and_ML.ipynb       # Feature extraction and ML pipeline
-        ├── visualisation_trad_seg.ipynb # Traditional segmentation visualization
-        │
-        └──
-        ├── features_extraction.py      # Feature extraction algorithms
-        ├── resize.py                   # Image preprocessing utilities
-        ├── segmentation_unet.py        # U-Net segmentation model
-        └── traditional_segmentation.py # Classical segmentation methods
+└── src/
+    ├── __init__.py
+    ├──
+    ├── eda.ipynb                   # Exploratory Data Analysis
+    ├── extract_and_ML.ipynb       # Feature extraction and ML pipeline
+    ├── visualisation_trad_seg.ipynb # Traditional segmentation visualization
+    │
+    ├── features_extraction.py      # Feature extraction algorithms
+    ├── resize.py                   # Image preprocessing utilities
+    ├── segmentation_unet.py        # U-Net segmentation model
+    └── traditional_segmentation.py # Classical segmentation methods
 ```
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 - Python 3.8+
@@ -101,7 +97,7 @@ cd kaggle_melanoma_classification
 pip install -r requirements.txt  # Create this file with above dependencies
 ```
 
-## 🔬 Methodology
+## Methodology
 
 ### 1. **Data preprocessing**
    - Image resizing to standard dimensions
